@@ -6,7 +6,7 @@
     <title>Favoritos</title>
     <link rel="stylesheet" href="css/output.css">
 </head>
-<body class="min-h-screen" style="background-color:#fff696;">
+<body class="min-h-screen" style="background-color:#FDF2EC;">
 
     <nav>
         <div class="flex flex-col md:flex-row items-center bg-green-800 p-5 justify-between md:justify-around gap-4 md:gap-0">
@@ -36,21 +36,21 @@
         Você ainda não favoritou nenhuma receita. Clique no ♥ de uma receita para ela aparecer aqui.
     </p>
 
-    <!--------------------------- CARDS ---------------------->
-    <!-- O grid que vai organizar os cards favoritados -->
     <div id="lista-favoritos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-5 md:p-10 max-w-7xl mx-auto justify-items-center"></div>
+    
 
-    <footer class="bg-green-800 text-center text-white flex items-center p-5 m-0 justify-around">
-        <p>Projeto de Introdução ao Desenvolvimento Web - ODS 12, metas: 12.3, 12.5 e 12.8 </p>
-    </footer>
 
-    <!-------------------- MODAL (POP-UP) -------------------->
+    <!-------------------- MODAL -------------------->
     <div id="receita" onclick="fecharSeClicarFora(event)" style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; z-index:50; background:rgba(0,0,0,0.5); align-items:center; justify-content:center; padding:20px;">
         <div class="bg-green-800 p-6 rounded-lg shadow-xl w-full max-w-lg" style="max-height:85vh; overflow-y:auto;">
             <div id="receita-conteudo"></div>
             <button onclick="fecharReceita()" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 mt-5 cursor-pointer">Fechar</button>
         </div>
     </div>
+    <footer class="bg-green-800 text-center text-white flex items-center p-5 m-0 justify-around">
+        <p>Projeto de Introdução ao Desenvolvimento Web - ODS 12, metas: 12.3, 12.5 e 12.8 </p>
+    </footer>
+   
 
     <script>
         function normalizar(texto) {
@@ -90,6 +90,9 @@
             if (event.key === 'Escape') fecharReceita();
         });
     </script>
+    
     <script src="js/favoritos.js"></script>
+    
 </body>
+ 
 </html>
