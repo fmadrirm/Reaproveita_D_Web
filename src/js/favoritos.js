@@ -1,4 +1,4 @@
-// Favoritos com localStorage: não precisa de banco nem servidor.
+
 const CHAVE_FAVORITOS = 'reaproveita_favoritos';
 
 function lerFavoritos() {
@@ -17,8 +17,7 @@ function salvarFavoritos(lista) {
     }
 }
 
-// O "id" da receita é o título dela dentro do modal (ex.: "luminaria").
-// Assim a mesma receita vale como uma só em qualquer página.
+
 function idDoCard(card) {
     const titulo = card.querySelector('.conteudo-receita h2');
     return titulo.textContent.trim().toLowerCase()
